@@ -26,10 +26,7 @@ Soy desarrollador junior y estudiante de Desarrollo de Aplicaciones Multiplatafo
 - **Portfolio Junior**: Portfolio web implementado en HTML y CSS con diseño oscuro, efectos interactivos y formulario de contacto.
 
 ## 📊 Estadísticas de GitHub
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maneh99&layout=compact&bg_color=00000000&hide_border=true&title_color=5eddc1&text_color=e2e8f0&locale=es" alt="Lenguajes Más Usados" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Maneh99&show_icons=true&bg_color=00000000&hide_border=true&title_color=5eddc1&icon_color=5eddc1&text_color=e2e8f0&locale=es" alt="Estadísticas de GitHub" />
-</div>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Maneh99&theme=oceanic-next&locale=es&date_format=j%20M%5B%20Y%5D&mode=weekly&card_width=590)](https://git.io/streak-stats)
 
 ## 📬 Contacto
 Si quieres hablar sobre desarrollo, proyectos o nuevas oportunidades, no dudes en contactarme:
